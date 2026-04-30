@@ -77,7 +77,7 @@ A full-stack web application that allows teams to manage projects, assign tasks,
 
 ### 1. Clone the Repository
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/okbaghel/task-management-application.git)
 
 ---
 
