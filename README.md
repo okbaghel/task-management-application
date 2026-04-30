@@ -6,7 +6,7 @@ A full-stack web application that allows teams to manage projects, assign tasks,
 
 ##  Demo Video
 
-https://your-demo-video-link
+[https://your-demo-video-link](https://www.loom.com/share/04939602308a4a98a0c2d0549a989ecd)
 
 ---
 
